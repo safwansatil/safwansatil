@@ -4,7 +4,7 @@
 
 
 
-I'm a Software Engineering undergraduate (2nd Year, IUT). Feel free to reach out.
+I'm a Software Engineering undergraduate (3rd Year, IUT). Feel free to reach out.
 
 ###
   
